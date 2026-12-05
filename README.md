@@ -59,7 +59,7 @@ Implemented so far:
 ## Quickstart
 
 ```bash
-git clone https://github.com/oavision7946/aie-faultline.git
+git clone https://github.com/orqueda/aie-faultline.git
 cd aie-faultline
 cp .env.example .env        # fill in the values. 
                             # CLICKHOUSE_WRITER_PASSWORD and CLICKHOUSE_READONLY_PASSWORD can be 
